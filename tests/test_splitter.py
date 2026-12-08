@@ -1,8 +1,14 @@
+import sys
+from pathlib import Path
+
+# Make the project root importable and find the sample document
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
 
 from rag import load_document, split_documents
 
 # Load document
-file_path = "Climatechange.docx"
+file_path = str(ROOT / "Climatechange.docx")
 
 documents = load_document(file_path)
 

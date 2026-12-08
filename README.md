@@ -17,7 +17,7 @@ and the retrieved source chunks are shown with each answer.
 ```
 app.py                Streamlit UI (upload, process, ask, show sources)
 rag.py                Pipeline: load -> split -> embed -> retrieve -> answer
-test_*.py             Small scripts to test each stage step by step
+tests/                Scripts to test each stage step by step
 Climatechange.docx    Sample document
 requirements.txt      Pinned dependencies
 ```

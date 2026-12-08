@@ -1,3 +1,10 @@
+import sys
+from pathlib import Path
+
+# Make the project root importable and find the sample document
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
 from rag import (
     load_document,
     split_documents,
@@ -7,7 +14,7 @@ from rag import (
 
 print("STEP 1: Loading document", flush=True)
 
-documents = load_document("Climatechange.docx")
+documents = load_document(str(ROOT / "Climatechange.docx"))
 
 print("STEP 2: Splitting document", flush=True)
 

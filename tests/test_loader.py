@@ -1,10 +1,17 @@
 import os
+import sys
+from pathlib import Path
+
+# Make the project root importable and find the sample document
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
 from rag import load_document
 
-# Givig the path of test file
-file_path = "Climatechange.docx"
+# Giving the path of test file
+file_path = str(ROOT / "Climatechange.docx")
 
-# Checking fle extension
+# Checking file extension
 extension = os.path.splitext(file_path)[1].lower()
 print("The filetype is : ", extension)
 
